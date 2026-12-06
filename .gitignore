@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Everything the pipeline writes in the working directory (run it to regenerate)
+/work/
+/logs/
+/results/
+/data/
+/*.csv
+/*.json
+/*.txt
+/awesome_readme.md
+!/requirements.txt
+
+# Your own config (copy from examples/)
+/overrides.json
+/review_decisions.csv

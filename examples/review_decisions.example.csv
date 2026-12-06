@@ -1,0 +1,4 @@
+id,decision,exclude_reason,review_note
+17,keep,,MCP server is in src/server.ts
+42,exclude,remote: hosted server only,
+58,exclude,not_a_server: client library,

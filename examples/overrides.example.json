@@ -1,0 +1,9 @@
+{
+ "11": {"skip": "HTTP-only server, no stdio transport"},
+ "23": {"extra_args": "stdio"},
+ "43": {"env": {"SERVICE_BASE_URL": "http://localhost:8080", "SERVICE_API_TOKEN": "dummy-token"}},
+ "54": {"install": "export COREPACK_ENABLE_DOWNLOAD_PROMPT=0 && corepack enable && pnpm install --no-frozen-lockfile"},
+ "86": {"cmd": "node dist/mcp.js"},
+ "235": {"ecosystem": "npm", "subdir": "typescript/server"},
+ "241": {"build_memory": "8g"}
+}

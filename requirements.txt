@@ -1,0 +1,4 @@
+# Collection, extraction, scanning and dataset scripts use only the standard library.
+# Needed for baseline_tfidf.py:
+scikit-learn>=1.3
+scipy>=1.10
